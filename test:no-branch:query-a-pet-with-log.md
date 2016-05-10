@@ -20,7 +20,7 @@ Get a pet with given petId with logging (petId is configured in the activity.)
     - save
 - add `transform` to `log pet`
 
-    ```
+    ```json
     [ {
       "type": 1,
       "mapTo": "message",
