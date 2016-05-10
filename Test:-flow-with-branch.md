@@ -1,3 +1,3 @@
-## case 1
+___Test cases___
 
-![](https://cloud.githubusercontent.com/assets/7562719/15133755/d8794672-161a-11e6-9392-e4a6fec154f8.png)
+1. [test:branch:try to find a pet, if the pet exists, delete it; otherwise create one.](https://github.com/TIBCOSoftware/flogo-web/wiki/test:branch:try-to-find-a-pet,-if-the-pet-exists,-delete-it;-otherwise-create-one.)
