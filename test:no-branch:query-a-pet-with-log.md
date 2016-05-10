@@ -1,5 +1,9 @@
+## Description
 Get a pet with given petId with logging (petId is configured in the activity.)
 
+## Flow
+
+## Steps
 - add trigger `tibco-rest`
 - add activity `tibco-log`
     - Rename to `log start`
