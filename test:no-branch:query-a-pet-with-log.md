@@ -2,7 +2,7 @@
 Get a pet with given petId with logging (petId is configured in the activity.)
 
 ## Flow
-![](https://cloud.githubusercontent.com/assets/7562719/15155643/451c418a-1698-11e6-8191-4cbf1a6f99aa.png)
+![](https://cloud.githubusercontent.com/assets/7562719/15156091/44148da4-169a-11e6-9950-8d5859e7149f.png)
 
 ## Steps
 - add trigger `tibco-rest`
