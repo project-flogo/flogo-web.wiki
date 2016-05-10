@@ -45,7 +45,7 @@ Get a pet with given petId with logging (petId is configured in the activity.)
     - save
 - run from trigger
 - edit `pet query` activity
-    - change `pathParams` to `{"petId":"222"}`
+    - change `pathParams` to `{"petId":"111"}`
     - save
     - run from tile
     - run from trigger
