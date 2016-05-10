@@ -19,14 +19,13 @@ Get a pet with given petId with logging (petId is configured in the activity.)
     - set `uri` to `http://petstore.swagger.io/v2/pet/:petId`
     - save
 - add `transform` to `pet query`
+
     ```json
-    [
-      {
-        "type": 1,
-        "mapTo": "pathParams",
-        "value": "tibco-rest.pathParams"
-      }
-    ]
+    [{
+      "type": 1,
+      "mapTo": "pathParams",
+      "value": "tibco-rest.pathParams"
+    }]
     ```
 - add activity `tibco-log`
     - Rename to `log pet`
