@@ -6,27 +6,18 @@ Get a pet with given petId with logging (petId is configured in the activity.)
 
 ## Steps
 - add trigger `tibco-rest`
-    - set `pathParams` to `{"petId":"222"}`
 - add activity `tibco-log`
-    - Rename to `log start`
+    - rename to `log start`
     - set `message` to `Start logging…`
     - set `flowInfo` to `True`
     - set `addToFlow` to `True`
     - save
 - add activity `tibco-rest`
-    - Rename to `pet query`
+    - rename to `pet query`
     - set `method` to `GET`
     - set `uri` to `http://petstore.swagger.io/v2/pet/:petId`
+    - set `pathParams` to `{"petId":"222"}`
     - save
-- add `transform` to `pet query`
-
-    ```json
-    [{
-      "type": 1,
-      "mapTo": "pathParams",
-      "value": "tibco-rest.pathParams"
-    }]
-    ```
 - add activity `tibco-log`
     - Rename to `log pet`
     - set `flowInfo` to `True`
