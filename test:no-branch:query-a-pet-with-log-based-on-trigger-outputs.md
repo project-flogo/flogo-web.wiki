@@ -1,7 +1,12 @@
-Get a pet with given petId with logging (petId is configured in the trigger.)
+## Description
+Get a pet with given petId with logging (petId is configured in the activity.)
 
+## Flow
+![](https://cloud.githubusercontent.com/assets/7562719/15155643/451c418a-1698-11e6-8191-4cbf1a6f99aa.png)
+
+## Steps
 - add trigger `tibco-rest`
-    - set `pathParams` to `{"petId":"111"}`
+    - set `pathParams` to `{"petId":"222"}`
 - add activity `tibco-log`
     - Rename to `log start`
     - set `message` to `Start logging…`
@@ -16,14 +21,12 @@ Get a pet with given petId with logging (petId is configured in the trigger.)
 - add `transform` to `pet query`
 
     ```json
-    [ {
+    [{
       "type": 1,
       "mapTo": "pathParams",
       "value": "tibco-rest.pathParams"
-    } ]
+    }]
     ```
-
-    - save
 - add activity `tibco-log`
     - Rename to `log pet`
     - set `flowInfo` to `True`
@@ -41,7 +44,8 @@ Get a pet with given petId with logging (petId is configured in the trigger.)
 
     - save
 - run from trigger
-- edit the trigger
-    - change `pathParams` to `{"petId":"222"}`
+- edit `pet query` activity
+    - change `pathParams` to `{"petId":"111"}`
     - save
+    - run from tile
     - run from trigger
