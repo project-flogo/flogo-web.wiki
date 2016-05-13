@@ -4,8 +4,6 @@
   
   This instance is the main instance, used for demo.
 
-  **login:** `sudo ssh -i "flogo-server-admin.pem" ubuntu@ec2-52-53-190-146.us-west-1.compute.amazonaws.com`
-
   **Short URL** [http://goo.gl/hbJn1F](http://goo.gl/hbJn1F)
 
   ![image](https://chart.googleapis.com/chart?cht=qr&chs=100x100&choe=UTF-8&chld=H|0&chl=http://goo.gl/hbJn1F)
@@ -13,8 +11,6 @@
 1. [Backup 1 Flogo Web Instance](http://ec2-52-53-172-155.us-west-1.compute.amazonaws.com)
   
   This instance is the first backup instance, used for backup.
-  
-  **login:** `sudo ssh -i "flogo-server-admin.pem" ubuntu@ec2-52-53-172-155.us-west-1.compute.amazonaws.com`
 
   **Short URL** [http://goo.gl/CSEUDU](http://goo.gl/CSEUDU)
 
@@ -24,8 +20,11 @@
   
   This instance is the second backup instance, used for backup.
 
-  **login:** `sudo ssh -i "flogo-server-admin.pem" ubuntu@ec2-52-53-205-24.us-west-1.compute.amazonaws.com`
-
   **Short URL** [http://goo.gl/0Yr2Rp](http://goo.gl/0Yr2Rp)
   
   ![image](https://chart.googleapis.com/chart?cht=qr&chs=100x100&choe=UTF-8&chld=H|0&chl=http://goo.gl/0Yr2Rp)
+
+
+1. **main** `sudo ssh -i "flogo-server-admin.pem" ubuntu@ec2-52-53-190-146.us-west-1.compute.amazonaws.com`
+1. **backup 1:** `sudo ssh -i "flogo-server-admin.pem" ubuntu@ec2-52-53-172-155.us-west-1.compute.amazonaws.com`
+1. **backup 2:** `sudo ssh -i "flogo-server-admin.pem" ubuntu@ec2-52-53-205-24.us-west-1.compute.amazonaws.com`
