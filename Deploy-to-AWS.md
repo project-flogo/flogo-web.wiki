@@ -35,3 +35,5 @@ Select Key pair
 ![](https://cloud.githubusercontent.com/assets/7562719/15240312/a258556c-189d-11e6-9a01-ec6ccef9b1da.png)
 Don't suggest you create new key pair. Please select "Choose an existing key pair", then select "flogo-server-admin"
 
+You can find it on [https://github.com/TIBCOSoftware/flogo-web/tree/develop/aws-deploy/certificate](https://github.com/TIBCOSoftware/flogo-web/tree/develop/aws-deploy/certificate)
+
