@@ -25,6 +25,6 @@
   ![image](https://chart.googleapis.com/chart?cht=qr&chs=100x100&choe=UTF-8&chld=H|0&chl=http://goo.gl/0Yr2Rp)
 
 
-1. **main** `sudo ssh -i "flogo-server-admin.pem" ubuntu@ec2-52-53-190-146.us-west-1.compute.amazonaws.com`
-1. **backup 1:** `sudo ssh -i "flogo-server-admin.pem" ubuntu@ec2-52-53-172-155.us-west-1.compute.amazonaws.com`
-1. **backup 2:** `sudo ssh -i "flogo-server-admin.pem" ubuntu@ec2-52-53-205-24.us-west-1.compute.amazonaws.com`
+*. **main** `sudo ssh -i "flogo-server-admin.pem" ubuntu@ec2-52-53-190-146.us-west-1.compute.amazonaws.com`
+*. **backup 1:** `sudo ssh -i "flogo-server-admin.pem" ubuntu@ec2-52-53-172-155.us-west-1.compute.amazonaws.com`
+*. **backup 2:** `sudo ssh -i "flogo-server-admin.pem" ubuntu@ec2-52-53-205-24.us-west-1.compute.amazonaws.com`
