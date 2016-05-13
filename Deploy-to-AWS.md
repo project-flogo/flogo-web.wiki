@@ -55,3 +55,17 @@ When you are connected to the instance with ssh install GIT with these commands.
 sudo apt-get update
 sudo apt-get -y install git
 ```
+
+### Step 10: Download repo
+
+First cache git credentials
+
+```
+git config --global credential.helper 'cache --timeout=36000'
+```
+
+Then clone the repo. If you want to clone the develop branch use the --branch flag
+
+```
+git clone https://github.com/TIBCOSoftware/flogo-web.git   --branch develop
+```
