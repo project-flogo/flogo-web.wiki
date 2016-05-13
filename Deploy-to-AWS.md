@@ -40,3 +40,11 @@ You can find it on [https://github.com/TIBCOSoftware/flogo-web/tree/develop/aws-
 ## Step 8: Connect server
 ![image](https://cloud.githubusercontent.com/assets/7562719/15240436/78c17bba-189e-11e6-8060-f93c8bdf3fc3.png)
 
+```
+cd [flogo-web-path]/aws-deploy/certificate
+sudo ssh -i "flogo-server-admin.pem" ubuntu@[url]
+```
+
+1. flogo-web-path: where you put your flogo-web code
+2. Update the url to the aws instance you want to connect
+
