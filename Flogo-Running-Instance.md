@@ -4,7 +4,7 @@
   
   This instance is the main instance, used for demo.
 
-  **login: ** `sudo ssh -i "flogo-server-admin.pem" ubuntu@ec2-52-53-190-146.us-west-1.compute.amazonaws.com`
+  **login:** `sudo ssh -i "flogo-server-admin.pem" ubuntu@ec2-52-53-190-146.us-west-1.compute.amazonaws.com`
 
   **Short URL** [http://goo.gl/hbJn1F](http://goo.gl/hbJn1F)
 
@@ -23,3 +23,5 @@
   **login:** `sudo ssh -i "flogo-server-admin.pem" ubuntu@ec2-52-53-205-24.us-west-1.compute.amazonaws.com`
 
   **Short URL** [http://goo.gl/0Yr2Rp](http://goo.gl/0Yr2Rp)
+  
+  ![image](https://chart.googleapis.com/chart?cht=qr&chs=100x100&choe=UTF-8&chld=H|0&chl=http://goo.gl/0Yr2Rp)
