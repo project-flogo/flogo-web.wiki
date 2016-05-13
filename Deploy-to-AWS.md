@@ -71,16 +71,21 @@ git clone https://github.com/TIBCOSoftware/flogo-web.git   --branch develop
 ```
 
 ### Step 11: Install required software
-
-Go to the folder **flogo-web/aws-deploy/install/**
-Run the file **install.sh**
+```
+cd flogo-web/aws-deploy/install/
+./install.sh
+```
 
 When the process is done, exit from ssh terminal and log again to refresh environment variables.
 
 ### Step 12: Install Flogo Web
 
-Go to the folder **flogo-web**
-Execute **aws.sh** file, it should start the Flogo web server, the engine and the services used by the application.
+```
+cd flogo-web/aws-deploy/
+./aws.sh
+```
+
+It should start the Flogo web server, the engine and the services used by the application.
 
 ### Step 13: Configure port 80
 In order to access to the app with the 80 port we need to execute this command which will  redirect all the traffic from the 80 port to 3010 port.
