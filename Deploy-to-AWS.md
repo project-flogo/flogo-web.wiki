@@ -2,7 +2,36 @@
 
 This document describe how to deploy flogo web to AWS
 
-## Select platform
+## Step 1: Choose an Amazon Machine Image (AMI)
 ![](https://cloud.githubusercontent.com/assets/7562719/15240017/983eb7f8-189b-11e6-8ae0-62dd3af227be.png)
-Selected: **Ubuntu Server 14.04 LTS**
+Selecte: **Ubuntu Server 14.04 LTS**
 ![](https://cloud.githubusercontent.com/assets/7562719/15240027/9fba820a-189b-11e6-86aa-58bec15a92ed.png)
+
+## Step 2: Choose an Instance Type
+![](https://cloud.githubusercontent.com/assets/7562719/15240029/a6881d0e-189b-11e6-81f8-945e71ce34fe.png)
+Select: **c4.xlarge**
+
+## Step 3: Configure Instance Details
+![](https://cloud.githubusercontent.com/assets/7562719/15240031/abba4dce-189b-11e6-9647-6f547d1d9baa.png)
+Use the default settings
+
+## Step 4: Add Storage
+![](https://cloud.githubusercontent.com/assets/7562719/15240035/b1067726-189b-11e6-9da3-0db33aab82f0.png)
+Use the default settings
+
+## Step 5: Tag Instance
+![](https://cloud.githubusercontent.com/assets/7562719/15240035/b1067726-189b-11e6-9da3-0db33aab82f0.png)
+You can give "Name", "flogo-server"
+
+## Step 6: Configure Security Group
+![](https://cloud.githubusercontent.com/assets/7562719/15240247/202cbde4-189d-11e6-9e34-70d7f4a14506.png)
+Select "flogo-server". Don't suggest you create new one
+
+## Step 7: Review Instance Launch
+![](https://cloud.githubusercontent.com/assets/7562719/15240290/7d7efd5e-189d-11e6-887f-9bea74123787.png)
+Review then click **Launch**
+
+Select Key pair 
+![](https://cloud.githubusercontent.com/assets/7562719/15240312/a258556c-189d-11e6-9a01-ec6ccef9b1da.png)
+Don't suggest you create new key pair. Please select "Choose an existing key pair", then select "flogo-server-admin"
+
