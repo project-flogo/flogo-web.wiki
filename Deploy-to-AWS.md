@@ -37,3 +37,6 @@ Don't suggest you create new key pair. Please select "Choose an existing key pai
 
 You can find it on [https://github.com/TIBCOSoftware/flogo-web/tree/develop/aws-deploy/certificate](https://github.com/TIBCOSoftware/flogo-web/tree/develop/aws-deploy/certificate)
 
+## Step 8: Connect server
+![image](https://cloud.githubusercontent.com/assets/7562719/15240436/78c17bba-189e-11e6-8060-f93c8bdf3fc3.png)
+
