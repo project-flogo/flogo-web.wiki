@@ -48,3 +48,10 @@ sudo ssh -i "flogo-server-admin.pem" ubuntu@[url]
 1. flogo-web-path: where you put your flogo-web code
 2. Update the url to the aws instance you want to connect
 
+## Step 9: Install GIT
+When you are connected to the instance with ssh install GIT with these commands.
+
+```
+sudo apt-get update
+sudo apt-get -y install git
+```
