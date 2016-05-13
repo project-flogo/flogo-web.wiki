@@ -14,7 +14,7 @@
   
   **login:** `sudo ssh -i "flogo-server-admin.pem" ubuntu@ec2-52-53-172-155.us-west-1.compute.amazonaws.com`
 
-  **Short URL** [http://goo.gl/hbJn1F](http://goo.gl/hbJn1F)
+  **Short URL** [http://goo.gl/CSEUDU](http://goo.gl/CSEUDU)
 
 1. [Backup 2 Flogo Web Instance](http://ec2-52-53-205-24.us-west-1.compute.amazonaws.com)
   
@@ -22,4 +22,4 @@
 
   **login:** `sudo ssh -i "flogo-server-admin.pem" ubuntu@ec2-52-53-205-24.us-west-1.compute.amazonaws.com`
 
-  **Short URL** [http://goo.gl/hbJn1F](http://goo.gl/hbJn1F)
+  **Short URL** [http://goo.gl/0Yr2Rp](http://goo.gl/0Yr2Rp)
