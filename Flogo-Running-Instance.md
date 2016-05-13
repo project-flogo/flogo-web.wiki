@@ -30,3 +30,7 @@
 * **main** `sudo ssh -i "flogo-server-admin.pem" ubuntu@ec2-52-53-190-146.us-west-1.compute.amazonaws.com`
 * **backup 1:** `sudo ssh -i "flogo-server-admin.pem" ubuntu@ec2-52-53-172-155.us-west-1.compute.amazonaws.com`
 * **backup 2:** `sudo ssh -i "flogo-server-admin.pem" ubuntu@ec2-52-53-205-24.us-west-1.compute.amazonaws.com`
+
+## Enable slackbot
+
+Inside instance make sure slack-integration `.env` exists and has the correct API token configured/uncommented for that instance. You can base on `.env.sample` file in the same location. More instructions to use the `.env.sample` in the [AWS deploy page](https://github.com/TIBCOSoftware/flogo-web/wiki/Deploy-to-AWS#step-12-configure-slack-bot).
