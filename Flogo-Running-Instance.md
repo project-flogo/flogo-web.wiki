@@ -35,8 +35,9 @@ This is how the bots are configured in Flogo slack team (flogo.slack.com):
 ## Connect and update all the running instances
 
 * **main** `sudo ssh -i "flogo-server-admin.pem" ubuntu@ec2-52-53-190-146.us-west-1.compute.amazonaws.com`
-* **backup 1:** `sudo ssh -i "flogo-server-admin.pem" ubuntu@ec2-52-53-172-155.us-west-1.compute.amazonaws.com`
-* **backup 2:** `sudo ssh -i "flogo-server-admin.pem" ubuntu@ec2-52-53-205-24.us-west-1.compute.amazonaws.com`
+* **backup 1** `sudo ssh -i "flogo-server-admin.pem" ubuntu@ec2-52-53-172-155.us-west-1.compute.amazonaws.com`
+* **backup 2** `sudo ssh -i "flogo-server-admin.pem" ubuntu@ec2-52-53-205-24.us-west-1.compute.amazonaws.com`
+* **test 1** `sudo ssh -i "flogo-server-admin.pem" ubuntu@ec2-54-67-30-216.us-west-1.compute.amazonaws.com`
 
 ## Enable slackbot
 
