@@ -23,6 +23,13 @@
   **Short URL** [http://goo.gl/0Yr2Rp](http://goo.gl/0Yr2Rp)
   
   ![image](https://chart.googleapis.com/chart?cht=qr&chs=100x100&choe=UTF-8&chld=H|0&chl=http://goo.gl/0Yr2Rp)
+1. [Test Flogo Web Instance](http://ec2-54-67-30-216.us-west-1.compute.amazonaws.com)
+  
+  This instance is used for develop team to test
+
+  **Short URL** [http://goo.gl/Sqojux](http://goo.gl/Sqojux)
+  
+  ![image](https://chart.googleapis.com/chart?cht=qr&chs=100x100&choe=UTF-8&chld=H|0&chl=http://goo.gl/Sqojux)
 
 ## Slack bots
 
