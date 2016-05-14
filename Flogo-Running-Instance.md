@@ -24,6 +24,13 @@
   
   ![image](https://chart.googleapis.com/chart?cht=qr&chs=100x100&choe=UTF-8&chld=H|0&chl=http://goo.gl/0Yr2Rp)
 
+## Slack bots
+
+This is how the bots are configured in Flogo slack team (flogo.slack.com):
+
+* `@flogo` (and slash commands or `/flogo` commands) - [Main Flogo Web Instance](http://ec2-52-53-190-146.us-west-1.compute.amazonaws.com)
+* `@floyd` - [Backup 1 Flogo Web Instance](http://ec2-52-53-172-155.us-west-1.compute.amazonaws.com)
+* `@floy2` - [Backup 2 Flogo Web Instance](http://ec2-52-53-205-24.us-west-1.compute.amazonaws.com)
 
 ## Connect and update all the running instances
 
