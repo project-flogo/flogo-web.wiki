@@ -2,7 +2,9 @@
 
 Query a pet by ID, and send the pet name to specify phone number
 
-http://ec2-54-67-30-216.us-west-1.compute.amazonaws.com:8888/pet/111111111111?phone=+16509655386
+// Query a not exist pet, you will receive "Error - Pet not find" 
+
+`http://ec2-54-67-30-216.us-west-1.compute.amazonaws.com:8888/pet/111111111111111111?phone=+16509655386`
 
 ## Design 
 
