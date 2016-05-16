@@ -1,8 +1,10 @@
 ## Description
 
-Customer registered, after customer registered then it will send customer id to specified phone
+query the weather information of a city and send to specify phone
 
-http://ec2-52-53-190-146.us-west-1.compute.amazonaws.com:7010/phone/+16509655386
+http://ec2-52-53-190-146.us-west-1.compute.amazonaws.com:8888/weather/lasvagas?phone=+16509655386
+
+You can change the city or phone number
 
 ## Design
 
