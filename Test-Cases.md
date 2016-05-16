@@ -4,3 +4,4 @@
 1. [Try to find a pet, if the pet exists, delete it; otherwise create one](https://github.com/TIBCOSoftware/flogo-web/wiki/test:with-branch:try-to-find-a-pet,-if-the-pet-exists,-delete-it;-otherwise-create-one.)
 1. [Test: customer registered](https://github.com/TIBCOSoftware/flogo-web/wiki/Test:-customer-registered)
 1. [Test: query pet and send to user](https://github.com/TIBCOSoftware/flogo-web/wiki/Test:-query-pet-and-send-to-user)
+1. [Test: weather](https://github.com/TIBCOSoftware/flogo-web/wiki/Test:-weather)
