@@ -1,3 +1,5 @@
+## Flogo Design
+
 1. Install activity and trigger
 2. Download build, target platform
 3. Docker image
@@ -8,7 +10,8 @@
 8. MVP for transformation
 9. Save my configuration, next time we can direct pick up, don't need to retype again
 
-Engine:
+## Engine:
+
 1. Data type : array
 2. JavaScript task
 3. Error handler
