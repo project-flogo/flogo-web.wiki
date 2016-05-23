@@ -15,6 +15,7 @@ List all the idea we thought, we can decide what we need to implement for next r
 1. Provide better UX for configure Branch. 
 1. If an activity/trigger's configure UI is long, need to provide a better design for this. For example, collapse and expend
 1. Update the gulp, provide product and develop mode
+1. Flogo Website
 
 ## State Server and Flow Server
 1. Reimplement use NodeJS
