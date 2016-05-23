@@ -10,6 +10,9 @@
 9. Save my configuration, next time we can direct pick up, don't need to retype again
 1. Reuse code between Front-End and Back-end 
 
+## State Server and Flow Server
+1. Reimplement use NodeJS
+
 ## Engine:
 
 1. Data type : array
@@ -17,8 +20,3 @@
 3. Error handler
 4. Data plug able system
 
-## State Server and Flow Server
-1. Reimplement use NodeJS
-
-
-Understand of engine code
