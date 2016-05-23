@@ -8,6 +8,7 @@
 7. QA
 8. MVP for transformation
 9. Save my configuration, next time we can direct pick up, don't need to retype again
+1. Reuse code between Front-End and Back-end 
 
 ## Engine:
 
@@ -15,5 +16,9 @@
 2. JavaScript task
 3. Error handler
 4. Data plug able system
+
+## State Server and Flow Server
+1. Reimplement use NodeJS
+
 
 Understand of engine code
