@@ -1,3 +1,5 @@
+List all the idea we thought, we can decide what we need to implement for next release.
+
 ## Flogo Design
 
 1. Install activity and trigger
