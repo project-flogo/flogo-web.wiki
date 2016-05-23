@@ -11,6 +11,7 @@
 1. Reuse code between Front-End and Back-end 
 1. Redesign Flogo/_config page
 1. Provide better UX for configure Branch. 
+1. If an activity/trigger's configure UI is long, need to provide a better design for this. For example, collapse and expend
 
 ## State Server and Flow Server
 1. Reimplement use NodeJS
