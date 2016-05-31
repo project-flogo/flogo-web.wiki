@@ -32,10 +32,10 @@ Target Open Source Date: End of June(???)
 ## Engine:
 
 1. Data type : array (H)
+1. Activity engine min version dependencies (H)
 1. Error handler (H)
 1. Code cleanup (H)
 1. Application state and activity(maybe activity, need to think more) (H)
 1. JavaScript task (M)
 1. Data plug able system (L)
-
 
