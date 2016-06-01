@@ -4,13 +4,13 @@ Target Open Source Date: End of June(???)
 
 ## Flogo Design
 
-1. Install activity and trigger (H)
-1. Docker image (H)
-1. Documents (H)
-1. Examples: at least two or three example of Raspberry pi (H)
-1. Flogo Website (H)
-1. QA - (H)
-1. Regression Test Suite & Automation - (M)
+1. Install activity and trigger (H)- Blithe
+1. Docker image (H) - Blithe
+1. Documents (H) - Fabian
+1. Examples: at least two or three example of Raspberry pi (H) - Jing
+1. Flogo Website (H) - Paul T
+1. QA - (H): ??
+1. Regression Test Suite & Automation - (M): 
 1. Download build based on selected target platform(M)
 1. Build multiple flows to one engine(M)
 1. Redesign Flogo/_config page (M)
