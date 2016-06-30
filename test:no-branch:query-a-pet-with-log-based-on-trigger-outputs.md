@@ -54,4 +54,3 @@ Get a pet with given petId with logging (petId is configured in the activity.)
     - run from tile
     - run from trigger
 
-[flow.json.zip](https://github.com/TIBCOSoftware/flogo-web/files/342099/query_pet_with_log_activity.json.zip)
