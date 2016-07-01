@@ -1,3 +1,5 @@
+JSON for directly importing: [try-find-pet.json.zip](https://github.com/TIBCOSoftware/flogo-web/files/342973/try-find-pet.json.zip)
+
 Try to find a pet, if exist, delete it, if not exist, add one.
 
 - add trigger `tibco-rest`
