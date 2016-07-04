@@ -1,9 +1,9 @@
 ## JSON
 
-[pet-query.json.zip](https://github.com/TIBCOSoftware/flogo-web/files/264698/pet-query.json.zip)
+[pet.query.json](https://github.com/TIBCOSoftware/flogo-web/files/346680/pet.query.json.zip)
 
 ## Description
-Get a pet with given petId with logging (petId is configured in the activity.)
+Get a pet with given petId with logging (petId is configured in the trigger.)
 
 ## Flow
 ![](https://cloud.githubusercontent.com/assets/7562719/15155643/451c418a-1698-11e6-8191-4cbf1a6f99aa.png)
