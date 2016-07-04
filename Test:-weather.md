@@ -12,4 +12,4 @@ You can change the city or phone number
 
 ## Configure JSON
 
-[weather.json](https://github.com/TIBCOSoftware/flogo-web/raw/docs/test/weather/weather.json)
+[weather.json](https://github.com/TIBCOSoftware/flogo-web/raw/docs/test/weather/weather.json) (Right click and save as)
