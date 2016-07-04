@@ -10,4 +10,4 @@ http://ec2-52-53-190-146.us-west-1.compute.amazonaws.com:7010/phone/+16509655386
 
 ## Configure JSON
 
-[customer-registered.json.zip](https://github.com/TIBCOSoftware/flogo-web/files/264878/customer-registered.json.zip)
+[customer-registered.json](https://github.com/TIBCOSoftware/flogo-web/raw/docs/test/customer-registered/customer-registered.json) (Right click and save as)

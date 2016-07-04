@@ -1,6 +1,6 @@
 ## Description
 
-query the weather information of a city and send to specify phone
+Query the weather information of a city and send to specific phone
 
 http://ec2-52-53-190-146.us-west-1.compute.amazonaws.com:8888/weather/lasvagas?phone=+16509655386
 
@@ -12,5 +12,4 @@ You can change the city or phone number
 
 ## Configure JSON
 
-[weather.json.zip](https://github.com/TIBCOSoftware/flogo-web/files/267102/weather.json.zip)
-
+[weather.json](https://github.com/TIBCOSoftware/flogo-web/raw/docs/test/weather/weather.json)

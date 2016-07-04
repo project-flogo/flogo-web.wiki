@@ -1,6 +1,6 @@
 ## JSON
 
-[pet.query.json](https://github.com/TIBCOSoftware/flogo-web/files/346680/pet.query.json.zip)
+[pet.query.json](https://github.com/TIBCOSoftware/flogo-web/raw/docs/test/query-pet/pet.query.json) (Right click and save as)
 
 ## Description
 Get a pet with given petId with logging (petId is configured in the trigger.)
@@ -53,4 +53,3 @@ Get a pet with given petId with logging (petId is configured in the trigger.)
     - save
     - run from tile
     - run from trigger
-

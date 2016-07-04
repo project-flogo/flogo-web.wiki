@@ -1,5 +1,5 @@
 ## JSON
-[flow.json.zip](https://github.com/TIBCOSoftware/flogo-web/files/342514/flogo.export.json.zip)
+[flow.json]https://github.com/TIBCOSoftware/flogo-web/raw/docs/test/query-a-pet-with-log/query-a-pet-with-log.json) (Right click and save as)
 
 ## Description
 Get a pet with given petId with logging (petId is configured in the activity.)

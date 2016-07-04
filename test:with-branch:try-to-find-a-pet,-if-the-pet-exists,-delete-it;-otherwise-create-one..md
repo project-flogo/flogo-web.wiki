@@ -1,4 +1,4 @@
-JSON for directly importing: [try-find-pet.json.zip](https://github.com/TIBCOSoftware/flogo-web/files/342973/try-find-pet.json.zip)
+JSON for directly importing: [try-find-pet.json](https://github.com/TIBCOSoftware/flogo-web/raw/docs/test/try-find-pet/try-find-pet.json) (Right click and save as)
 
 Try to find a pet, if exist, delete it, if not exist, add one.
 
