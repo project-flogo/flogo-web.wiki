@@ -43,7 +43,7 @@ export FLOGO_WEB_DEV_ROOT=/home/user/projects/flogo-web
 
 You can add the export sentence to your profile to avoid manually executing it each time you open a terminal. 
 
-## Run the application
+# Run the application
 
 1. `cd` to the directory where you cloned the [flogo-cicd repository](https://github.com/TIBCOSoftware/flogo-cicd.git) or clone it if you haven't already.
 1. Run
