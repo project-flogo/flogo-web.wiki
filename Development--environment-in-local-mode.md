@@ -16,7 +16,7 @@ Make sure you have git access for following repositories:
 3. [flogo-services](https://github.com/TIBCOSoftware/flogo-services.git)
 4. [flogo-lib](https://github.com/TIBCOSoftware/flogo-lib.git)
 5. [flogo-web](https://github.com/TIBCOSoftware/flogo-web.git)
-5. [flogo-cicd](https://github.com/TIBCOSoftware/flogo-web.git)
+5. [flogo-cicd](https://github.com/TIBCOSoftware/flogo-cicd.git)
 
 ## Get the source code
 
