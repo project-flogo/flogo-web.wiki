@@ -48,7 +48,7 @@ You can add the export sentence to your profile to avoid manually executing it e
 1. `cd` to the directory where you cloned the [flogo-cicd repository](https://github.com/TIBCOSoftware/flogo-cicd.git) or clone it if you haven't already.
 1. Run
 ```sh
-cd ./docker/flogo-web/start.sh
+./docker/flogo-web/start.sh
 ```
 
 Application and services will be started, when you see the following banner in the console flogo will be ready to be used in your browser:
