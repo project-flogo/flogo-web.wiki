@@ -75,4 +75,4 @@ alias fg-dev="bash <path where you cloned flogo-cicd>/docker/flogo-web/start.sh"
 
 ## Run issues
 
-Try deleting the `dist` folder inside your flogo-web cophy and start the application again.
+Try deleting the `dist` folder inside your flogo-web copy and start the application again.
