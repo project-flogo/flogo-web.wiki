@@ -11,6 +11,7 @@ This document introduces how to setup your flogo-web development environment
     - Make sure you add $GOPATH/bin to your $PATH variable. Instructions related to the $GOPATH variable are found in the above link in the "Test your installation" section.
   - GB - Follow instructions from here: https://getgb.io
   - Node JS 6.4.0 - Download it from here https://nodejs.org/en/download/releases/
+  - Install the flogo cli tool: https://github.com/TIBCOSoftware/flogo-cli
 
 ## Make sure you have access to source code
 Make sure you have git access for following repositories:
