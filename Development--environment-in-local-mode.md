@@ -6,10 +6,10 @@ This document introduces how to setup your flogo-web development environment
 - Docker and docker-compose for Mac or Windows or Linux (https://www.docker.com) 1.12.0-rc4-beta20 or later
 - For windows you will need basic support for bash scripting, you can use git's bash replacement or any other terminal emulator instead of the dos/window standard command line
 - For local mode:
-  - GO Lang 1.7 - Download it from here https://golang.org/dl/ and install and install as shown here https://golang.org/doc/install
+  - GO Lang 1.7 - Follow the instructions here https://golang.org/doc/install
+    - Make sure you add $GOPATH/bin to your $PATH variable. Instructions related to the $GOPATH variable are found in the above link in the "Test your installation" section.
   - GB - Follow instructions from here: https://getgb.io
   - Node JS 6.4.0 - Download it from here https://nodejs.org/en/download/releases/
-
 ## Make sure you have access to source code
 Make sure you have git access for following repositories:
 
