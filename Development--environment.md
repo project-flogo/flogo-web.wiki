@@ -39,55 +39,70 @@ Chose and follow **one** of these methods to get the images:
 1. Pull from TIBCO reldocker
 1. Build the images locally
 
-### Pull from dockerhub
+### Method 1: Pull from dockerhub
 
 In your terminal log into docker hub
 ```
 docker login
 ```
 
-After you athenticated, pull the images.
+After you authenticated, pull the images.
 
 Pull the base image
-```
+```sh
 docker pull flogo/flogo-base
 ```
 
 Pull the state service image
-```
+```sh
 docker pull flogo/state-service
 ```
 
 Pull the flow service image
-```
+```sh
 docker pull flogo/flow-service
 ```
 
-### Pull from TIBCO reldocker
+### Method 2: Pull from TIBCO reldocker
 
-*TBA*
-
-In your terminal run
+In your terminal login to reldocker using you LDAP credentials
+```sh
 docker login reldocker.tibco.com
+```
 
-After you athenticated, pull the images.
+After you authenticated, pull the images:
 
 Pull the base image
+```sh
+docker pull reldocker.tibco.com/flogo/flogo-base:latest
 ```
-docker pull flogo/flogo-base
+
+Rename the base image:
+```sh
+docker tag reldocker.tibco.com/flogo/flogo-base:latest flogo/flogo-base:latest 
 ```
 
 Pull the state service image
+```sh
+docker pull reldocker.tibco.com/flogo/state-service:latest
 ```
-docker pull flogo/state-service
+
+Rename the state service image:
+```sh
+docker tag reldocker.tibco.com/flogo/state-service:latest flogo/sate-service:latest 
 ```
 
 Pull the flow service image
-```
-docker pull flogo/flow-service
+```sh
+docker pull reldocker.tibco.com/flogo/flow-service:latest
 ```
 
-### Build the images locally
+Rename the flow service image:
+```sh
+docker tag reldocker.tibco.com/flogo/flow-service:latest flogo/flow-service:latest 
+```
+
+### Method 3: Build the images locally
 
 Follow the instructions in https://github.com/TIBCOSoftware/flogo-cicd using the private registry method and build *only* the following images (in the specified order, do not use the "build-all.sh" script):
 
