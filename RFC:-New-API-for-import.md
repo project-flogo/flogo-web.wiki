@@ -85,19 +85,20 @@ Function exposed by the plugin. This function will be called during the import p
 @param {RawAppWrapper} rawAppWrapper - original app being imported plus some utility functions to make it easier to query the app 
 @param {AppDraft} appDraft - the in progress work
 */
-export function flowImporter(rawAppWrapper: RawAppWrapper, appDraft: AppDraft) {
+export function customPluginImporter(rawAppWrapper: RawAppWrapper, appDraft: AppDraft) {
   // use utility to query for handlers 
-  const originalHandlers = rawAppWrapper.getHandlersByType('github.com/project-flogo/flow');
+  const originalHandlers = rawAppWrapper.getHandlersByType('github.com/some/resource/type');
  
   originalHandlers.forEach(
     originalHandler => {
-      const normalizedHandler = runSomeFlowSpecificLogic(originalHandler);
+      const normalizedHandler = runSomeResourceSpecificLogic(originalHandler);
       // plugin knows how to navigate its type of handler
-      const flowId = origHandler.action.flowId;
-      let resource = appDraft.resources.get(flowId);
+      const resourceId = origHandler.action.linkToResource;
+      let resource = appDraft.resources.get(resourceId);
       if (!resource) {
-         const rawResource = rawAppWrapper.resources.get(flowId);
-         resource = normalizeFlow(resource);
+         // resource hasn't been registered yet
+         const rawResource = rawAppWrapper.resources.get(resourceId);
+         resource = normalizeResource(resource);
       }
       const trigger = appDraft.triggers.get(origHandler.triggerId);
       // resource is a direct reference, this way we can remove the burden from resource plugin of reconciling the
@@ -117,15 +118,17 @@ export function flowImporter(rawAppWrapper: RawAppWrapper, appDraft: AppDraft) {
 
 ### Glossary:
 
-- id normalization: process to translate the user defined ids in a app.json to be imported  to the internal format of the ids
-- id reconciliation: process to reconcile the initial ids to the internal ids, it's necessary to fix the references between entities (ex. handler to resource, subflows) after the id normalization has happened
+- id normalization: process to translate the user defined IDs (trigger id, action id, etc.) in an app.json  to the internal format of the ids.
+- id reconciliation: process to reconcile the initial IDs to the internal IDs. It's necessary to fix the references between entities (ex. handler to resource, subflows) after the ID normalization has been applied.
 
 ### Requirements
 
 1. It should allow a way to validate the data and report import errors back to the user.
 2. --- ??
 
-Handler to resource links will need to be normalized so internally we only deal with one type of link. Having the actions always to be shared actions will allow to support all possible combinations of handler to resource links. For that all inlined actions will need to be converted to shared actions during import.
+Handler to resource links will need to be normalized so internally we only deal with one type of link. We will have the actions always to be "shared" actions, this will allow to support all possible combinations of handler to resource links. For this all inlined actions will need to be converted to shared actions during import.
+
+Normalized model:
 
 ```
 +---------+       +----------+      +--------+         +----------+
@@ -135,8 +138,8 @@ Handler to resource links will need to be normalized so internally we only deal 
 
 ### High level view of the process from Flogo Server perspective
 
-The import process relies in two principal elements:
-1. The `RawAppWrapper`: which contains the initial data being imported and additional utilities to query for data, for example a `getHandlersByRef()`. This is the data to be imported and should be considered read-only, changes to this structure won't be persisted.
+The import process relies in two principal components:
+1. The `RawAppWrapper`: which contains the initial data being imported (the flogo.json data) and additional utilities to query for data, for example a `getHandlersByRef()`. This is the data to be imported and should be considered read-only, changes to this structure won't be persisted.
 2. The `AppDraft: represents an app in-progress of being imported. The plugins can modify the draft as they deem convenient. At the end the draft will be converted into the app that will be stored in the server.
 
 Import process steps:
@@ -221,25 +224,6 @@ interface ResourceDraft {
   data: unknown;
 }
 
-```
-
-#### Interface that the plugin needs to implement
-
-```ts
-type ImporterFn = (rawAppWrapper: RawAppWrapper, appDraft: AppDraft) => void;
-```
-
-### Internal implementation
-
-```ts
-function importApp(rawApp: object, plugins: ImporterFn[]) {
-  // minimum normalization. no ids normalization
-  let appWrapper: RawAppWrapper = createAppWrapper(rawApp);
-  let appDraft: AppDraft = createAppDraft(appWrapper);
-  plugins.forEach(plugin => plugin(appWrapper, appDraft));
-  const importedApp = finalizeDraft(appDraft);
-  appService.save(importedApp);
-}
 ```
 
 ## Drawbacks
