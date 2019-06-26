@@ -6,6 +6,30 @@ Introduces a new process for importing/exporting that addresses existing limitat
 
 The current import process only allows to tap into the processing of a single handler or a single resource at a time. This approach limits the flexibility of the import and makes it complicated to incorporate processing actions defined at the root app.json level and to process handlers that are linked to more than on action (`triggers[].handler.actions[]` array). It also makes it complicated to incorporate concepts that span beyond the scope of a single handler or resource, such as channels and subflows, because there's no access to the rest of the application being imported.
 
+### Support for shared actions
+
+```
+                        +----------------------------+
+                        |         1. action          |
+                        |                            v
++---------+         +---+-----+                 +----+-----+
+| trigger +-------->+ handler +---------------->+ resource |
++---------+         +---+-----+   2. actions[]  +----------+
+                        |
+                        | 3. actionId
+                        v
+                    +---+----+
+                    | action |
+                    +--------+
+
+```
+
+```
++---------+       +----------+      +--------+         +----------+
+| trigger |------>| handler |------>| action |-------->| resource |
++---------+       +---+-----+       +--------+         +----------+
+```
+
 ## Basic example
 
 The plugin exposes a single function that when called will import all its related objects (handlers, actions, resources).
